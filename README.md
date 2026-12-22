@@ -1,17 +1,15 @@
-# activite_firebase
+﻿# Magazine Infos : gestion des rédacteurs
 
-A new Flutter project.
+Activité 3 du cours Développement Mobile D-CLIC (niveau approfondi), réalisée par Harmonic Hounleba.
 
-## Getting Started
+## Fonctionnalités
+L'application permet d'ajouter, de lister en temps réel, de modifier et de supprimer des rédacteurs enregistrés dans Cloud Firestore, collection `redacteurs` (champs `nom` et `specialite`).
 
-This project is a starting point for a Flutter application.
+## Architecture MVC
+- `lib/models` : la classe Redacteur
+- `lib/controllers` : RedacteurController, seul point d'accès à Firestore
+- `lib/views` : les pages de l'application
+- `lib/widgets` : les composants réutilisables
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Lancement
+Placer `google-services.json` dans `android/app/`, puis exécuter `flutter pub get` et `flutter run` sur un appareil Android.
