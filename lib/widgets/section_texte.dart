@@ -1,0 +1,17 @@
+import 'package:flutter/material.dart';
+
+class SectionTexte extends StatelessWidget {
+  const SectionTexte({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const Padding(
+      padding: EdgeInsets.all(20),
+      child: Text(
+          'Magazine Infos est bien plus qu’un simple magazine d’informations. C’est votre '
+          'passerelle vers le monde, une source de connaissances et d’actualités '
+          'soigneusement sélectionnées sur les enjeux mondiaux, la culture, la science '
+          'et le divertissement.'),
+    );
+  }
+}
